@@ -1,0 +1,964 @@
+{
+  "fields": [
+    {
+      "id": "hero-title",
+      "label": "主标题",
+      "value": "One Spin.\nZero Search.",
+      "device": "shared",
+      "section": "首屏",
+      "type": "text"
+    },
+    {
+      "id": "hero-description",
+      "label": "产品简介",
+      "value": "A workflow organization system designed for makers, creators, engineers, and DIY enthusiasts.",
+      "device": "shared",
+      "section": "首屏",
+      "type": "text"
+    },
+    {
+      "id": "hero-signup-top",
+      "label": "报名说明第一行",
+      "value": "Join the launch list and unlock exclusive",
+      "device": "shared",
+      "section": "首屏",
+      "type": "text"
+    },
+    {
+      "id": "hero-signup-tail",
+      "label": "报名说明第二行",
+      "value": "launch pricing",
+      "device": "shared",
+      "section": "首屏",
+      "type": "text"
+    },
+    {
+      "id": "hero-email",
+      "label": "邮箱输入提示",
+      "value": "Enter your email",
+      "device": "shared",
+      "section": "首屏",
+      "type": "text"
+    },
+    {
+      "id": "hero-signup-button",
+      "label": "报名按钮文案",
+      "value": "Sign Up",
+      "device": "shared",
+      "section": "首屏",
+      "type": "text"
+    },
+    {
+      "id": "hero-signup-offer",
+      "label": "报名按钮下方说明",
+      "value": "After signup,\nreserve for $5 and save up to $163 at launch.",
+      "device": "shared",
+      "section": "首屏",
+      "type": "text"
+    },
+    {
+      "id": "hero-logo-desktop",
+      "device": "desktop",
+      "section": "首屏",
+      "label": "桌面页头标志",
+      "type": "media",
+      "imageOnly": true,
+      "value": {
+        "kind": "image",
+        "src": "assets/hero-logo-desktop.svg"
+      }
+    },
+    {
+      "id": "hero-logo-mobile",
+      "device": "mobile",
+      "section": "首屏",
+      "label": "手机页头标志",
+      "type": "media",
+      "imageOnly": true,
+      "value": {
+        "kind": "image",
+        "src": "assets/hero-logo-mobile.svg"
+      }
+    },
+    {
+      "id": "hero-kickstarter",
+      "device": "shared",
+      "section": "首屏",
+      "label": "报名说明标识（Kickstarter）",
+      "type": "media",
+      "imageOnly": true,
+      "value": {
+        "kind": "image",
+        "src": "assets/hero-kickstarter.png"
+      }
+    },
+    {
+      "id": "hero-media",
+      "device": "shared",
+      "section": "首屏",
+      "label": "正式首屏主图",
+      "type": "media",
+      "posterRequired": true,
+      "value": {
+        "kind": "image",
+        "src": "assets/hero-photo.webp"
+      }
+    },
+    {
+      "id": "mobile-opening-media",
+      "device": "mobile",
+      "section": "首屏",
+      "label": "手机开场主图",
+      "type": "media",
+      "posterRequired": true,
+      "value": {
+        "kind": "image",
+        "src": "assets/intro-mobile-photo.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-60",
+      "device": "desktop",
+      "section": "痛点共鸣",
+      "label": "Does This Look Familiar ?",
+      "type": "text",
+      "value": "Does This \nLook Familiar ?"
+    },
+    {
+      "id": "body-desktop-179-61",
+      "device": "desktop",
+      "section": "痛点共鸣",
+      "label": "Searching. Digging. Stopping halfwa…",
+      "type": "text",
+      "value": "Searching.\nDigging.\nStopping halfway because one critical part is missing.\nSound familiar?\n\nEvery missing screw.\nEvery misplaced tool.\nEvery interruption.\n\nBreaks your creative momentum.\nThe real problem isn't clutter.\nIt's losing focus."
+    },
+    {
+      "id": "body-desktop-179-62",
+      "device": "desktop",
+      "section": "痛点共鸣",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "video",
+        "src": "assets/spinwork-landing-original.mp4",
+        "poster": "assets/spinwork-landing-poster.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-69",
+      "device": "desktop",
+      "section": "解决方案",
+      "label": "A Better Workflow Starts with a Spi…",
+      "type": "text",
+      "value": "A Better Workflow Starts \nwith a Spin."
+    },
+    {
+      "id": "body-desktop-179-70",
+      "device": "desktop",
+      "section": "解决方案",
+      "label": "With one simple rotation, the parts…",
+      "type": "text",
+      "value": "With one simple rotation,\nthe parts you need come directly to you.\n\nNo digging.\nNo guessing.\nNo wasted time.\n\nJust:\n\nSpin.\n\nFind.\n\nDone."
+    },
+    {
+      "id": "body-desktop-179-71",
+      "device": "desktop",
+      "section": "解决方案",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-71.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-79",
+      "device": "desktop",
+      "section": "核心卖点01",
+      "label": "Brand Strategy",
+      "type": "text",
+      "value": "01  \nOne Spin. Instant Access."
+    },
+    {
+      "id": "body-desktop-179-81",
+      "device": "desktop",
+      "section": "核心卖点01",
+      "label": "Turn every project from \"Where is i…",
+      "type": "text",
+      "value": "Turn every project from\n\n\"Where is it?\"\nto\n\"Let's do this.\""
+    },
+    {
+      "id": "body-desktop-179-82",
+      "device": "desktop",
+      "section": "核心卖点01",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-82.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-86",
+      "device": "desktop",
+      "section": "核心卖点02",
+      "label": "Brand Strategy",
+      "type": "text",
+      "value": "02  \nSee Everything\nat \na Glance."
+    },
+    {
+      "id": "body-desktop-179-88",
+      "device": "desktop",
+      "section": "核心卖点02",
+      "label": "Visible storage. No digging. No gue…",
+      "type": "text",
+      "value": "Visible storage.\n\nNo digging.\nNo guesswork.\n\nEverything exactly where you expect it."
+    },
+    {
+      "id": "body-desktop-179-89",
+      "device": "desktop",
+      "section": "核心卖点02",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-89.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-93",
+      "device": "desktop",
+      "section": "核心卖点03",
+      "label": "Brand Strategy",
+      "type": "text",
+      "value": "03  \nBuilt \nAround \nYour Workflow."
+    },
+    {
+      "id": "body-desktop-179-95",
+      "device": "desktop",
+      "section": "核心卖点03",
+      "label": "Modular.  Flexible.  Expandable. Or…",
+      "type": "text",
+      "value": "Modular.\n\nFlexible.\n\nExpandable.\n\nOrganize your workspace your way."
+    },
+    {
+      "id": "body-desktop-179-96",
+      "device": "desktop",
+      "section": "核心卖点03",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-96.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-125",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "Built for Creators",
+      "type": "text",
+      "value": "Built for \nCreators"
+    },
+    {
+      "id": "body-desktop-179-130",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-130.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-132",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "3D Printing & Engineering",
+      "type": "text",
+      "value": "3D Printing & Engineering"
+    },
+    {
+      "id": "body-desktop-179-134",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "图片 2",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-134.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-136",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "LEGO Building",
+      "type": "text",
+      "value": "LEGO Building"
+    },
+    {
+      "id": "body-desktop-179-139",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "图片 3",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-139.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-141",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "Jewelry Making",
+      "type": "text",
+      "value": "Jewelry Making"
+    },
+    {
+      "id": "body-desktop-179-143",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "图片 4",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-143.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-145",
+      "device": "desktop",
+      "section": "使用场景",
+      "label": "Woodworking",
+      "type": "text",
+      "value": "Woodworking"
+    },
+    {
+      "id": "body-desktop-179-100",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "Prototype Story",
+      "type": "text",
+      "value": "Prototype\nStory"
+    },
+    {
+      "id": "body-desktop-179-103",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "More than a year of development. 12…",
+      "type": "text",
+      "value": "More than a year of development.\n\n120+ hours of prototype printing.\n\n17 major design iterations.\n\nEvery rotation. \nEvery connector.\nEvery detail refined for daily use."
+    },
+    {
+      "id": "body-desktop-179-104",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "原型制作媒体",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/user-4588ef18996527f53a1dff38810bb8584eceadcd61510dffda73dab35b5dc52c.gif"
+      }
+    },
+    {
+      "id": "body-desktop-179-107",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "Iterating the Prototype",
+      "type": "text",
+      "value": "Iterating the Prototype"
+    },
+    {
+      "id": "body-desktop-179-111",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "图片 2",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-111.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-113",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "Form & Structure Exploration",
+      "type": "text",
+      "value": "Form & Structure Exploration"
+    },
+    {
+      "id": "body-desktop-179-115",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "图片 3",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-115.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-117",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "Mold Development for Components",
+      "type": "text",
+      "value": "Mold Development for Components"
+    },
+    {
+      "id": "body-desktop-179-119",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "图片 4",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-119.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-121",
+      "device": "desktop",
+      "section": "产品原型",
+      "label": "Material Testing",
+      "type": "text",
+      "value": "Material Testing"
+    },
+    {
+      "id": "body-desktop-179-171",
+      "device": "desktop",
+      "section": "福利",
+      "label": "Join Early. Get More.",
+      "type": "text",
+      "value": "Join Early. \nGet More."
+    },
+    {
+      "id": "body-desktop-611-1547",
+      "device": "desktop",
+      "section": "福利",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-611-1547.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-174",
+      "device": "desktop",
+      "section": "福利",
+      "label": "Subscribers will receive:",
+      "type": "text",
+      "value": "Subscribers will receive:"
+    },
+    {
+      "id": "body-desktop-179-176",
+      "device": "desktop",
+      "section": "福利",
+      "label": "01 Kickstarter launch reminder",
+      "type": "text",
+      "value": "01 Kickstarter launch reminder"
+    },
+    {
+      "id": "body-desktop-179-178",
+      "device": "desktop",
+      "section": "福利",
+      "label": "02 Super Early Bird Price",
+      "type": "text",
+      "value": "02 Super Early Bird Price"
+    },
+    {
+      "id": "body-desktop-179-180",
+      "device": "desktop",
+      "section": "福利",
+      "label": "03 Exclusive launch rewards",
+      "type": "text",
+      "value": "03 Exclusive launch rewards"
+    },
+    {
+      "id": "body-desktop-179-182",
+      "device": "desktop",
+      "section": "福利",
+      "label": "04 Behind-the-scenes updates",
+      "type": "text",
+      "value": "04 Behind-the-scenes updates"
+    },
+    {
+      "id": "body-desktop-179-184",
+      "device": "desktop",
+      "section": "福利",
+      "label": "05 First access before the public",
+      "type": "text",
+      "value": "05 First access before the public"
+    },
+    {
+      "id": "body-desktop-179-185",
+      "device": "desktop",
+      "section": "页尾",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-179-185.webp"
+      }
+    },
+    {
+      "id": "body-desktop-179-187",
+      "device": "desktop",
+      "section": "页尾",
+      "label": "Ready to Stop Searching?",
+      "type": "text",
+      "value": "Ready to Stop Searching?"
+    },
+    {
+      "id": "body-desktop-179-193",
+      "device": "desktop",
+      "section": "页尾",
+      "label": "订阅说明",
+      "type": "text",
+      "value": "Get a launch alert when SPINWORK goes live on Kickstarter."
+    },
+    {
+      "id": "body-desktop-611-1577",
+      "device": "desktop",
+      "section": "页尾",
+      "label": "Sign Up",
+      "type": "text",
+      "value": "Sign Up"
+    },
+    {
+      "id": "body-desktop-611-1579",
+      "device": "desktop",
+      "section": "页尾",
+      "label": "Enter your email",
+      "type": "text",
+      "value": "Enter your email"
+    },
+    {
+      "id": "body-mobile-56-2087",
+      "device": "mobile",
+      "section": "痛点共鸣",
+      "label": "Does This Look Familiar?",
+      "type": "text",
+      "value": "Does This Look Familiar?"
+    },
+    {
+      "id": "body-mobile-56-2088",
+      "device": "mobile",
+      "section": "痛点共鸣",
+      "label": "Searching. Digging. Stopping halfwa…",
+      "type": "text",
+      "value": "Searching.\nDigging.\nStopping halfway because one critical part is missing.\nSound familiar?\n\nEvery missing screw.\nEvery misplaced tool.\nEvery interruption.\n\nBreaks your creative momentum.\nThe real problem isn't clutter.\nIt's losing focus."
+    },
+    {
+      "id": "body-mobile-60-319",
+      "device": "mobile",
+      "section": "痛点共鸣",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "video",
+        "src": "assets/spinwork-landing-original.mp4",
+        "poster": "assets/spinwork-landing-poster.webp"
+      }
+    },
+    {
+      "id": "body-mobile-60-326",
+      "device": "mobile",
+      "section": "痛点共鸣",
+      "label": "A Better Workflow Starts with a Spi…",
+      "type": "text",
+      "value": "A Better Workflow \nStarts with a Spin."
+    },
+    {
+      "id": "body-mobile-60-327",
+      "device": "mobile",
+      "section": "痛点共鸣",
+      "label": "With one simple rotation, the parts…",
+      "type": "text",
+      "value": "With one simple rotation,\nthe parts you need come directly to you.\n\nNo digging.\nNo guessing.\nNo wasted time.\n\nJust:\n\nSpin.\n\nFind.\n\nDone."
+    },
+    {
+      "id": "body-mobile-60-328",
+      "device": "mobile",
+      "section": "痛点共鸣",
+      "label": "图片 2",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-60-328.webp"
+      }
+    },
+    {
+      "id": "body-mobile-56-2107",
+      "device": "mobile",
+      "section": "核心卖点01",
+      "label": "Brand Strategy",
+      "type": "text",
+      "value": "01  One Spin. \nInstant Access."
+    },
+    {
+      "id": "body-mobile-56-2109",
+      "device": "mobile",
+      "section": "核心卖点01",
+      "label": "Turn every project from \"Where is i…",
+      "type": "text",
+      "value": "Turn every project from\n\n\"Where is it?\"\nto\n\"Let's do this.\""
+    },
+    {
+      "id": "body-mobile-56-2110",
+      "device": "mobile",
+      "section": "核心卖点01",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-56-2110.webp"
+      }
+    },
+    {
+      "id": "body-mobile-60-353",
+      "device": "mobile",
+      "section": "核心卖点02",
+      "label": "Brand Strategy",
+      "type": "text",
+      "value": "02  See Everything \nat a Glance."
+    },
+    {
+      "id": "body-mobile-60-355",
+      "device": "mobile",
+      "section": "核心卖点02",
+      "label": "Visible storage. No digging. No gue…",
+      "type": "text",
+      "value": "Visible storage.\n\nNo digging.\nNo guesswork.\n\nEverything exactly where you expect it."
+    },
+    {
+      "id": "body-mobile-60-356",
+      "device": "mobile",
+      "section": "核心卖点02",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-60-356.webp"
+      }
+    },
+    {
+      "id": "body-mobile-60-337",
+      "device": "mobile",
+      "section": "核心卖点03",
+      "label": "Brand Strategy",
+      "type": "text",
+      "value": "03  Built Around \nYour Workflow."
+    },
+    {
+      "id": "body-mobile-60-339",
+      "device": "mobile",
+      "section": "核心卖点03",
+      "label": "Modular.  Flexible.  Expandable. Or…",
+      "type": "text",
+      "value": "Modular.\n\nFlexible.\n\nExpandable.\n\nOrganize your workspace your way."
+    },
+    {
+      "id": "body-mobile-60-340",
+      "device": "mobile",
+      "section": "核心卖点03",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-60-340.webp"
+      }
+    },
+    {
+      "id": "body-mobile-56-2367",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "Built for Creators",
+      "type": "text",
+      "value": "Built for Creators"
+    },
+    {
+      "id": "body-mobile-56-2373",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-56-2373.webp"
+      }
+    },
+    {
+      "id": "body-mobile-56-2375",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "3D Printing & Engineering",
+      "type": "text",
+      "value": "3D Printing & Engineering"
+    },
+    {
+      "id": "body-mobile-56-2378",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "图片 2",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-56-2378.webp"
+      }
+    },
+    {
+      "id": "body-mobile-56-2380",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "LEGO Building",
+      "type": "text",
+      "value": "LEGO Building"
+    },
+    {
+      "id": "body-mobile-56-2384",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "图片 3",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-56-2384.webp"
+      }
+    },
+    {
+      "id": "body-mobile-56-2386",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "Jewelry Making",
+      "type": "text",
+      "value": "Jewelry Making"
+    },
+    {
+      "id": "body-mobile-56-2389",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "图片 4",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-56-2389.webp"
+      }
+    },
+    {
+      "id": "body-mobile-56-2391",
+      "device": "mobile",
+      "section": "使用场景",
+      "label": "Woodworking",
+      "type": "text",
+      "value": "Woodworking"
+    },
+    {
+      "id": "body-mobile-56-2115",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "Prototype Story",
+      "type": "text",
+      "value": "Prototype Story"
+    },
+    {
+      "id": "body-mobile-56-2118",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "More than a year of development. 12…",
+      "type": "text",
+      "value": "More than a year of development.\n\n120+ hours of prototype printing.\n\n17 major design iterations.\n\nEvery rotation.\nEvery connector.\nEvery detail refined for daily use."
+    },
+    {
+      "id": "body-mobile-56-2119",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "原型制作媒体",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/user-4588ef18996527f53a1dff38810bb8584eceadcd61510dffda73dab35b5dc52c.gif"
+      }
+    },
+    {
+      "id": "body-mobile-60-467",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "Iterating the Prototype",
+      "type": "text",
+      "value": "Iterating the Prototype"
+    },
+    {
+      "id": "body-mobile-60-471",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "图片 2",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-60-471.webp"
+      }
+    },
+    {
+      "id": "body-mobile-60-476",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "Form & Structure Exploration",
+      "type": "text",
+      "value": "Form & Structure Exploration"
+    },
+    {
+      "id": "body-mobile-60-478",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "图片 3",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-60-478.webp"
+      }
+    },
+    {
+      "id": "body-mobile-60-483",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "Mold Development for Components",
+      "type": "text",
+      "value": "Mold Development for Components"
+    },
+    {
+      "id": "body-mobile-60-485",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "图片 4",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-60-485.webp"
+      }
+    },
+    {
+      "id": "body-mobile-60-490",
+      "device": "mobile",
+      "section": "产品原型",
+      "label": "Material Testing",
+      "type": "text",
+      "value": "Material Testing"
+    },
+    {
+      "id": "body-mobile-56-2090",
+      "device": "mobile",
+      "section": "福利",
+      "label": "Join Early. Get More.",
+      "type": "text",
+      "value": "Join Early. \nGet More."
+    },
+    {
+      "id": "body-mobile-611-1582",
+      "device": "mobile",
+      "section": "福利",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/body-611-1582.webp"
+      }
+    },
+    {
+      "id": "body-mobile-56-2093",
+      "device": "mobile",
+      "section": "福利",
+      "label": "Subscribers will receive:",
+      "type": "text",
+      "value": "Subscribers will receive:"
+    },
+    {
+      "id": "body-mobile-56-2095",
+      "device": "mobile",
+      "section": "福利",
+      "label": "01 Kickstarter launch reminder",
+      "type": "text",
+      "value": "01 Kickstarter launch reminder"
+    },
+    {
+      "id": "body-mobile-56-2097",
+      "device": "mobile",
+      "section": "福利",
+      "label": "02 Super Early Bird Price",
+      "type": "text",
+      "value": "02 Super Early Bird Price"
+    },
+    {
+      "id": "body-mobile-56-2099",
+      "device": "mobile",
+      "section": "福利",
+      "label": "03 Exclusive launch rewards",
+      "type": "text",
+      "value": "03 Exclusive launch rewards"
+    },
+    {
+      "id": "body-mobile-56-2101",
+      "device": "mobile",
+      "section": "福利",
+      "label": "04 Behind-the-scenes updates",
+      "type": "text",
+      "value": "04 Behind-the-scenes updates"
+    },
+    {
+      "id": "body-mobile-56-2103",
+      "device": "mobile",
+      "section": "福利",
+      "label": "05 First access before the public",
+      "type": "text",
+      "value": "05 First access before the public"
+    },
+    {
+      "id": "body-mobile-61-595",
+      "device": "mobile",
+      "section": "页尾",
+      "label": "图片 1",
+      "type": "media",
+      "value": {
+        "kind": "image",
+        "src": "assets/user-bef4ce71b1c5bf2bf70934ecf01241fa2941bb756f6204359e96fcd584c08eb1.jpg"
+      }
+    },
+    {
+      "id": "body-mobile-611-1677",
+      "device": "mobile",
+      "section": "页尾",
+      "label": "Ready to Stop Searching?",
+      "type": "text",
+      "value": "Ready to Stop Searching?"
+    },
+    {
+      "id": "body-mobile-611-1681",
+      "device": "mobile",
+      "section": "页尾",
+      "label": "订阅说明",
+      "type": "text",
+      "value": "Get a launch alert when SPINWORK goes live on Kickstarter."
+    },
+    {
+      "id": "body-mobile-61-615",
+      "device": "mobile",
+      "section": "页尾",
+      "label": "Enter your email",
+      "type": "text",
+      "value": "Enter your email"
+    },
+    {
+      "id": "body-mobile-61-617",
+      "device": "mobile",
+      "section": "页尾",
+      "label": "Sign Up",
+      "type": "text",
+      "value": "Sign Up"
+    }
+  ]
+}

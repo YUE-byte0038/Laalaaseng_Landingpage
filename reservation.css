@@ -1,0 +1,134 @@
+.reservation {
+  container-type: inline-size;
+  background: #e9e7e2;
+}
+.reserve-header {
+  display: flex;
+  align-items: center;
+  height: calc(71 * 100cqw / 1280);
+  padding-inline: calc(61 * 100cqw / 1280);
+  background: #fffdf9;
+}
+.reserve-header img { display: block; width: calc(168 * 100cqw / 1280); height: auto; }
+.reserve-scene {
+  --u: calc(100cqw / 1280);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: calc(28 * var(--u)) 0 calc(40 * var(--u));
+  min-height: calc(729 * var(--u));
+  background: #f3f1eb;
+  overflow: hidden;
+  color: #171717;
+}
+.standing-photo, .desktop-photo { display: none; }
+@media (min-width: 768px) {
+  .reserve-scene::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('./assets/reserve-desktop-background.webp') center top / cover no-repeat;
+    opacity: 0.6;
+    pointer-events: none;
+  }
+}
+.reserve-scene :is(h1, p, table, button, a) { position: relative; z-index: 1; }
+.reserve-scene :where(h1, p) { margin: 0; }
+.reserve-scene h1 {
+  width: calc(419 * var(--u));
+  font: italic 600 calc(36 * var(--u))/1.12 'Rethink Sans', sans-serif;
+}
+.reserve-offer { margin-top: calc(19 * var(--u)); color: #b83900; width: calc(415 * var(--u)); text-align: center; font-size: calc(20 * var(--u)); }
+.reserve-description, .reserve-fee {
+  width: calc(403 * var(--u));
+  color: #4a4946;
+  text-align: center;
+  font-size: max(12px, calc(18 * var(--u)));
+  line-height: 1.3;
+}
+.reserve-description { margin-top: calc(20 * var(--u)); }
+.reserve-fee { margin-top: calc(28 * var(--u)); }
+.reserve-button, .reserve-skip {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.25em 0.85em;
+  text-decoration: none;
+  color: #fff;
+  white-space: nowrap;
+}
+.reserve-button { margin-top: calc(14 * var(--u)); background: #e74600; font-size: calc(29 * var(--u)); }
+.reserve-skip { margin-top: calc(28 * var(--u)); background: #786f65; font-size: calc(15 * var(--u)); padding: .8em 1.6em; }
+.reserve-status {
+  margin-top: calc(8 * var(--u));
+  width: max-content;
+  max-width: 92%;
+  padding: 2px 8px;
+  background: #fffdf9;
+  font-size: max(12px, calc(14 * var(--u)));
+  text-align: center;
+}
+.reserve-prices {
+  scroll-margin-top: 24px;
+  margin-top: calc(28 * var(--u));
+  width: calc(844 * var(--u));
+  border-collapse: collapse;
+  background: #fff;
+  font-size: max(12px, calc(17 * var(--u)));
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+  table-layout: auto;
+}
+.reserve-prices :is(th, td) { padding: calc(7 * var(--u)) calc(10 * var(--u)); font-weight: 500; }
+.reserve-prices th:first-child { width: 27%; }
+.reserve-prices thead th { vertical-align: bottom; font-weight: 600; }
+.reserve-prices tbody tr { border-top: 1px solid #17171714; }
+.reserve-prices :is(th, td):not(:first-child) { text-align: right; }
+.reserve-prices td { white-space: nowrap; }
+@media (max-width: 767px) {
+  .reserve-header { height: 47px; padding: 0; justify-content: center; background: #e9e7e2; }
+  .reserve-header img { width: 96px; }
+  .reserve-scene {
+    --u: min(calc(100cqw / 390), 1.25px);
+    align-items: stretch;
+    min-height: auto;
+    max-width: 540px;
+    padding: 0 16px 56px;
+    margin-inline: auto;
+    background: #e9e7e2;
+  }
+  .standing-photo, .desktop-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 360 / 375;
+  }
+  .standing-photo img, .desktop-photo { display: block; width: 100%; object-fit: cover; }
+  .standing-photo img { height: 100%; }
+  .desktop-photo { order: 6; }
+  .reserve-scene h1, .reserve-scene p, .reserve-button, .reserve-skip, .reserve-prices {
+    width: auto;
+  }
+  .reserve-scene h1 { order: 1; margin: 14px 3% 0; font-size: max(20px, calc(24 * var(--u))); text-align: center; }
+  .reserve-offer { order: 2; margin: 12px 0 16px; font-size: max(15px, calc(18 * var(--u))); }
+  .reserve-description { order: 3; margin-top: 0; text-align: left; font-size: max(14px, calc(16 * var(--u))); }
+  .reserve-prices { order: 4; width: 100%; margin: 20px 0 0; background: #49261d; color: white; font-size: max(11px, calc(12 * var(--u))); table-layout: fixed; }
+  .reserve-prices :is(th, td) { padding: 8px 6px; }
+  .reserve-prices th:first-child { width: 31%; }
+  .reserve-prices tbody tr { border-color: #ffffff26; }
+  .reserve-button { order: 5; margin: 16px auto 24px; min-height: 44px; font-size: max(15px, calc(17 * var(--u))); padding: .55em 1.4em; }
+  .reserve-status { order: 5; align-self: center; margin-bottom: 10px; }
+  .reserve-fee { order: 7; margin: 24px 4% 16px; font-size: max(13px, calc(15 * var(--u))); }
+  .reserve-skip { order: 8; margin-top: 0; align-self: center; font-size: calc(12 * var(--u)); }
+}
+
+.reserve-impact-dust {
+  position: absolute;
+  z-index: 2;
+  width: 54px;
+  height: 30px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #fff9 0%, #ded5c988 37%, #84756740 58%, transparent 73%);
+  pointer-events: none;
+}
